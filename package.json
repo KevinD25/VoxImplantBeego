@@ -17,7 +17,7 @@
   "author": "Kevin Davis",
   "license": "ISC",
   "dependencies": {
-    "@angular/common": "^9.0.5",
+    "@angular/common": "^19.2.16",
     "rxjs": "^6.5.4",
     "voximplant-websdk": "^4.3.71878"
   },
